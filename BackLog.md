@@ -47,9 +47,9 @@ Accepting
 
 | User Story ID | Description | Story Point | Risk Level |
 | --- | --- | --- | --- |
-| US 05.01.01\* | Driver can accept request and receive payment upon completion of the ride | 6 | HIGH |
+| US 05.01.01 | Driver can accept request and accept payment upon completion of the ride | 6 | HIGH |
 | US 05.02.01 | Driver can view the last request that he accepted | 4 | HIGH |
-| US 05.03.01\* | Driver can see if their offer was accepted by the server | 6 | HIGH |
+| US 05.03.01 | Driver can see if their offer was accepted by the server | 6 | HIGH |
 
 Offline behavior
 
