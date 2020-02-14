@@ -18,7 +18,7 @@ N/A
 |Lyuyang Wang|lyuyang|Created the interface for the rider, and wrote the description for those interface, format the interface with the description. Collaborate with Zoe to merge together part 2. Created the story board for rider by case flows.|The group work together and had very clear division of labour. Every one worked hard and participated in, discuss together. There has very good communication on online and talked face to face. Really looking forward to next group work.|
 |Junyao Cui|Lospub|Focus on drawing the UML with Xiyuan and Jonathan. Discussing the user story by the whole group.|The communication is really good and each member in the group is really nice. Everyone in the group did their best to finish their own part of the work.|
 |Jonathon Martin|jcmartin|Worked on the UML class diagram with jun yao and xi yuan. Helped each other out when necessary.|everyone contributed their effort and it was great working with the group, we all dedicated our effort and time to make sure the work is divided up evenly, and everyone agrees and understand each other.|
-|Xiyuan Shen|xiyuan1|
+|Xiyuan Shen|xiyuan1|Analysis and worked on Backlog with my team. Draw part(including Model and Controller) of the UML graph with Cao. Clear up the logic of interface with Cao and Zeo|All my teammates are good. We all spend a lots of time on it, and everyone did great work. We all participated in, and communicate with each other once there are problemes.|
 
 ## <a name="P3"></a>
 ## Part 3
