@@ -15,7 +15,7 @@ N/A
 |:---:|:---:|:---|:---|
 |Junqi Zou|zou5|I created the interfaces for users and drivers, and I wrote descriptions for these interfaces. The interfaces for riders are created by Lyuyang, and I converted our interfaces and descriptions to the submitted image format. Also, I created the StoryBoard Use Case Flows of users and drivers.|I think the group-work went quite well, and the distribution of everyone's work is fair. We worked hard together to get this part done, and we discussed a lot in all the parts.|
 |Yuqian Cao|yuqian5|I created the Home page, BackLog page, Contribution page, Glossary and Information Sources page, Object Oriented Analysis page, UI Storyboard Sequences page, User Interface Mockups page. I also contributed to the making of Backlog and coordination between team members.|I believe that the team collaborated very well and everyone made a substantial contribution to the final product.|
-|Lyuyang Wang|lyuyang|
+|Lyuyang Wang|lyuyang|Created the interface for the rider, and wrote the description for those interface, format the interface with the description. Collaborate with Zoe to merge together part 2. Created the story board for rider by case flows.|The group work together and had very clear division of labour. Every one worked hard and participated in, discuss together. There has very good communication on online and talked face to face. Really looking forward to next group work.|
 |Junyao Cui|Lospub|
 |Jonathon Martin|jcmartin|
 |Xiyuan Shen|xiyuan1|
