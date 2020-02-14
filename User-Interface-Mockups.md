@@ -4,3 +4,7 @@
 |![Imgur](https://i.imgur.com/k3g6dxM.png)|![Imgur](https://i.imgur.com/KPyCg4y.png)|![Imgur](https://i.imgur.com/oYDNbX3.png)|![Imgur](https://i.imgur.com/hGDW96J.png)|
 
 
+![Imgur](https://i.imgur.com/PlraXqw.png)
+![Imgur](https://i.imgur.com/JexM4uk.png)
+![Imgur](https://i.imgur.com/HBk4VlN.png)
+
