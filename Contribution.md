@@ -17,7 +17,7 @@ N/A
 |Yuqian Cao|yuqian5|I created the Home page, BackLog page, Contribution page, Glossary and Information Sources page, Object Oriented Analysis page, UI Storyboard Sequences page, User Interface Mockups page. I also contributed to the making of Backlog and coordination between team members.|I believe that the team collaborated very well and everyone made a substantial contribution to the final product.|
 |Lyuyang Wang|lyuyang|Created the interface for the rider, and wrote the description for those interface, format the interface with the description. Collaborate with Zoe to merge together part 2. Created the story board for rider by case flows.|The group work together and had very clear division of labour. Every one worked hard and participated in, discuss together. There has very good communication on online and talked face to face. Really looking forward to next group work.|
 |Junyao Cui|Lospub|
-|Jonathon Martin|jcmartin|
+|Jonathon Martin|jcmartin|Worked on the UML class diagram with jun yao and xi yuan. Helped each other out when necessary.|everyone contributed their effort and it was great working with the group, we all dedicated our effort and time to make sure the work is divided up evenly, and everyone agrees and understand each other.|
 |Xiyuan Shen|xiyuan1|
 
 ## <a name="P3"></a>
