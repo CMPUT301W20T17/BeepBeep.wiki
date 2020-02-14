@@ -17,8 +17,8 @@
 ## Part 2
 
 - [Product Backlog](https://github.com/CMPUT301W20T17/BeepBeep/wiki/BackLog)
-- [User Interface Mockup]()
-- [Object-Oriented Analysis]()
+- [User Interface Mockup](https://github.com/CMPUT301W20T17/BeepBeep/wiki/User-Interface-Mockup)
+- [Object-Oriented Analysis](https://github.com/CMPUT301W20T17/BeepBeep/wiki/Object-Oriented-Analysis)
 - [Glossary and Information Sources](https://github.com/CMPUT301W20T17/BeepBeep/wiki/Glossary-and-Information-Sources)
 
 ## <a name="P3"></a>
