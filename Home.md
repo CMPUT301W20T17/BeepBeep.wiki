@@ -14,4 +14,4 @@
 - [Product Backlog](https://github.com/CMPUT301W20T17/BeepBeep/wiki/BackLog)
 - [User Interface Mockup]()
 - [Object-Oriented Analysis]()
-- [Glossary and Information Sources]()
+- [Glossary and Information Sources](https://github.com/CMPUT301W20T17/BeepBeep/wiki/Glossary-and-Information-Sources)
