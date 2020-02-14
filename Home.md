@@ -5,6 +5,7 @@
 - [Part 2](#P2)
 - [Part 3](#P3)
 - [Part 4](#P4)
+- [CONTRIBUTION](#contribution)
 
 ## <a name="Team"></a>
 ## Team Members
@@ -29,3 +30,8 @@ InProgress...
 ## <a name="P4"></a>
 ## Part 4
 InProgress...
+
+## <a name="contribution"></a>
+## Contribution 
+
+[GOTO](https://github.com/CMPUT301W20T17/BeepBeep/wiki/Contribution)
