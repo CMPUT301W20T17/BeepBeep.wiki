@@ -75,3 +75,12 @@ Payment
 | --- | --- | --- | --- |
 | US 08.01.01 | Rider can generate QRbuck | 4 | HIGH |
 | US 08.02.01 | Driver can scan QRbuck | 4 | HIGH |
+
+
+
+TODO:
+better description, more detailed!
+
+create card in github project using the user story number, then assignment team member into each story
+---- and the assignment should be roughly equal amongst the members 
+
