@@ -23,3 +23,6 @@ N/A
 
 ## <a name="P4"></a>
 ## [Part 4]()
+
+
+TODO: add sequence for offline function 
