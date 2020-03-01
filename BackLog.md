@@ -34,7 +34,7 @@ User Profile
 | User Story ID | Description | Story Point | Risk Level | Status | Assignment |
 | --- | --- | --- | --- | --- | --- |
 | US 03.01.01 | User have profile with unique-username and contact info | 2 | HIGH |TODO|P2|
-| US 03.02.01 | User can edit contact info | 2 | LOW |TODO|P3|
+| US 03.02.01 | User can edit contact info | 2 | LOW |TODO|P2|
 | US 03.03.01 | User can retrieve contact info of anything whom they&#39;ve interacted with before | 6 | LOW |TODO|P2|
 
 
