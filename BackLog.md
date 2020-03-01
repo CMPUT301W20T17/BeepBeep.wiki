@@ -2,8 +2,8 @@ Requests
 
 | User Story ID | Description | Story Point | Risk Level | Status |
 | --- | --- | --- | --- | --- |
-| US 01.01.01 | Rider request ride | 5 | HIGH ||
-| US 01.02.01 | Rider view own request | 5 | HIGH ||
+| US 01.01.01 | Rider request ride | 5 | HIGH |TODO|
+| US 01.02.01 | Rider view own request | 5 | HIGH |TODO|
 | US 01.03.01 | Rider get notice of request being accepted | 7 | HIGH ||
 | US 01.04.01 | Rider can cancel request | 5 | HIGH ||
 | US 01.05.01 | Rider can contact driver who accepted their request | 5 | MEDIUM ||
