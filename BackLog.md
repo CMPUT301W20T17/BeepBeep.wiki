@@ -17,9 +17,9 @@ Requests
 
 Status
 
-| User Story ID | Description | Story Point | Risk Level |
-| --- | --- | --- | --- |
-| US 02.01.01 | User can see the status of their request | 6 | HIGH |
+| User Story ID | Description | Story Point | Risk Level | Status |
+| --- | --- | --- | --- | --- |
+| US 02.01.01 | User can see the status of their request | 6 | HIGH ||
 
 
 
@@ -27,54 +27,54 @@ Status
 
 User Profile
 
-| User Story ID | Description | Story Point | Risk Level |
-| --- | --- | --- | --- |
-| US 03.01.01 | User have profile with unique-username and contact info | 2 | HIGH |
-| US 03.02.01 | User can edit contact info | 2 | LOW |
-| US 03.03.01 | User can retrieve contact info of anything whom they&#39;ve interacted with before | 6 | LOW |
+| User Story ID | Description | Story Point | Risk Level | Status |
+| --- | --- | --- | --- | --- |
+| US 03.01.01 | User have profile with unique-username and contact info | 2 | HIGH |TODO|
+| US 03.02.01 | User can edit contact info | 2 | LOW |TODO|
+| US 03.03.01 | User can retrieve contact info of anything whom they&#39;ve interacted with before | 6 | LOW |TODO|
 
 
 
 Searching
 
-| User Story ID | Description | Story Point | Risk Level |
-| --- | --- | --- | --- |
-| US 04.01.01 | Driver can see a list of request sorted based on geolocation | 8 | HIGH |
+| User Story ID | Description | Story Point | Risk Level | Status |
+| --- | --- | --- | --- | --- |
+| US 04.01.01 | Driver can see a list of request sorted based on geolocation | 8 | HIGH ||
 
 
 
 Accepting
 
-| User Story ID | Description | Story Point | Risk Level |
-| --- | --- | --- | --- |
-| US 05.01.01 | Driver can accept request and accept payment upon completion of the ride | 6 | HIGH |
-| US 05.02.01 | Driver can view the last request that he accepted | 4 | HIGH |
-| US 05.03.01 | Driver can see if their offer was accepted by the server | 6 | HIGH |
+| User Story ID | Description | Story Point | Risk Level | Status |
+| --- | --- | --- | --- | --- |
+| US 05.01.01 | Driver can accept request and accept payment upon completion of the ride | 6 | HIGH ||
+| US 05.02.01 | Driver can view the last request that he accepted | 4 | HIGH ||
+| US 05.03.01 | Driver can see if their offer was accepted by the server | 6 | HIGH ||
 
 Offline behavior
 
-| User Story ID | Description | Story Point | Risk Level |
-| --- | --- | --- | --- |
-| US 06.01.01 | Driver can see ride history offline | 3 | LOW |
-| US 06.02.01 | Rider can see current request offline | 3 | LOW |
+| User Story ID | Description | Story Point | Risk Level | Status |
+| --- | --- | --- | --- | --- |
+| US 06.01.01 | Driver can see ride history offline | 3 | LOW ||
+| US 06.02.01 | Rider can see current request offline | 3 | LOW ||
 
 
 
 Location
 
-| User Story ID | Description | Story Point | Risk Level |
-| --- | --- | --- | --- |
-| US 07.01.01 | Rider can specify request start point and destination on interactive map | 8 | HIGH |
-| US 07.02.01 | Driver can view request start point and destination on interactive map | 8 | HIGH |
+| User Story ID | Description | Story Point | Risk Level | Status |
+| --- | --- | --- | --- | --- |
+| US 07.01.01 | Rider can specify request start point and destination on interactive map | 8 | HIGH ||
+| US 07.02.01 | Driver can view request start point and destination on interactive map | 8 | HIGH ||
 
 
 
 Payment
 
-| User Story ID | Description | Story Point | Risk Level |
-| --- | --- | --- | --- |
-| US 08.01.01 | Rider can generate QRbuck | 4 | HIGH |
-| US 08.02.01 | Driver can scan QRbuck | 4 | HIGH |
+| User Story ID | Description | Story Point | Risk Level | Status |
+| --- | --- | --- | --- | --- |
+| US 08.01.01 | Rider can generate QRbuck | 4 | HIGH ||
+| US 08.02.01 | Driver can scan QRbuck | 4 | HIGH ||
 
 
 
