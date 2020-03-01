@@ -59,8 +59,8 @@ Offline behavior
 
 | User Story ID | Description | Story Point | Risk Level | Status |
 | --- | --- | --- | --- | --- |
-| US 06.01.01 | Driver can see ride history offline | 3 | LOW ||
-| US 06.02.01 | Rider can see current request offline | 3 | LOW ||
+| US 06.01.01 | Driver can see ride history offline | 3 | LOW |TODO|
+| US 06.02.01 | Rider can see current request offline | 3 | LOW |TODO|
 
 
 
