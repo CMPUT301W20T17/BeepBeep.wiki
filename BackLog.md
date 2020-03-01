@@ -23,7 +23,7 @@ Status
 
 | User Story ID | Description | Story Point | Risk Level | Status |
 | --- | --- | --- | --- | --- |
-| US 02.01.01 | User can see the status of their request | 6 | HIGH ||
+| US 02.01.01 | User can see the status of their request | 6 | HIGH |TODO|
 
 
 
