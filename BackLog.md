@@ -1,3 +1,6 @@
+Points Total: 125
+Points Completed: 0
+
 Requests
 
 | User Story ID | Description | Story Point | Risk Level | Status |
