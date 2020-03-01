@@ -4,14 +4,14 @@ Requests
 | --- | --- | --- | --- | --- |
 | US 01.01.01 | Rider request ride | 5 | HIGH |TODO|
 | US 01.02.01 | Rider view own request | 5 | HIGH |TODO|
-| US 01.03.01 | Rider get notice of request being accepted | 7 | HIGH ||
-| US 01.04.01 | Rider can cancel request | 5 | HIGH ||
-| US 01.05.01 | Rider can contact driver who accepted their request | 5 | MEDIUM ||
-| US 01.06.01 | Rider can get price estimate and can add tip if desired | 3 | MEDIUM 
+| US 01.03.01 | Rider get notice of request being accepted | 7 | HIGH |TODO|
+| US 01.04.01 | Rider can cancel request | 5 | HIGH |TODO|
+| US 01.05.01 | Rider can contact driver who accepted their request | 5 | MEDIUM |TODO|
+| US 01.06.01 | Rider can get price estimate and can add tip if desired | 3 | MEDIUM ||
 | US 01.07.01 | Rider can confirm the completion of request and pay | 10 | HIGH ||
-| US 01.08.01 | Rider can cancel ride before pickup | 5 | HIGH ||
-| US 01.10.01 | Rider can see info of the driver that accepted their request | 5 | MEDIUM ||
-| US 01.11.01 | Rider can rate driver (binary rating) | 5 | MEDIUM ||
+| US 01.08.01 | Rider can cancel ride before pickup | 5 | HIGH |TODO|
+| US 01.10.01 | Rider can see info of the driver that accepted their request | 5 | MEDIUM |TODO|
+| US 01.11.01 | Rider can rate driver (binary rating) | 5 | MEDIUM |TODO|
 
 
 
