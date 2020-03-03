@@ -11,7 +11,7 @@ N/A
 
 ## <a name="P2"></a>
 ## Part 2
-![](https://i.imgur.com/Bhm97es.png)
+![](https://imgur.com/a/oHjTaiw)
 ![](https://i.imgur.com/mIQBJrG.png)
 ![](https://i.imgur.com/cLOrbBQ.png)
 
