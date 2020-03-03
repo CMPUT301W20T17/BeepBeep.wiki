@@ -17,6 +17,7 @@ N/A
 ![Imgur](https://i.imgur.com/dEu7zQJ.png)
 ![Imgur](https://i.imgur.com/kAK3RmA.png)
 ![Imgur](https://i.imgur.com/zgtWowe.png)
+![Imgur](https://imgur.com/a/quKFEy4)
 
 ## <a name="P3"></a>
 ## [Part 3]()
