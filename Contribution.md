@@ -22,7 +22,10 @@ N/A
 
 ## <a name="P3"></a>
 ## Part 3
-InProgress...
+
+|NAME|CCID|CONTRIBUTION|PEER REVIEW|
+|:---:|:---:|:---|:---|
+|Yuqian Cao|yuqian5|Added log in, sign up feature, makePayment and receivePayment to the app, also created a class to generate secure password hashes and salt, create the data template on firebase Accounts collection. I also acted as the scrum master that help coordinate the team members and handles most pull request to the master.
 
 ## <a name="P4"></a>
 ## Part 4
