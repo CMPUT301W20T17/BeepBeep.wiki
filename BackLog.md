@@ -77,8 +77,8 @@ Payment
 
 | User Story ID | Description | Story Point | Risk Level | Status | Assignment |
 | --- | --- | --- | --- | --- | --- |
-| US 08.01.01 | Rider can generate QRbuck | 4 | HIGH ||
-| US 08.02.01 | Driver can scan QRbuck | 4 | HIGH ||
+| US 08.01.01 | Rider can generate QRbuck | 10 | HIGH | COMPLETE | P3 |
+| US 08.02.01 | Driver can scan QRbuck | 10 | HIGH | COMPLETE | P3 |
 
 
 
