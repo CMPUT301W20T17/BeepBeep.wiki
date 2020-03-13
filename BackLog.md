@@ -1,6 +1,6 @@
 Points Total: 145
 
-Points Completed: 0
+Points Completed: 77
 
 Requests
 
