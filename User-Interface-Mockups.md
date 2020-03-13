@@ -17,6 +17,9 @@ N/A
 
 ## <a name="P3"></a>
 ## Part 3
+![](https://i.imgur.com/dORONv6.png)
+![](https://i.imgur.com/eOMYg1i.png)
+![](https://i.imgur.com/VcxD6AT.png)
 
 ## <a name="P4"></a>
 ## Part 4
