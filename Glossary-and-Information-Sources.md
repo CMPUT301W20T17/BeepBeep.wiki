@@ -40,7 +40,6 @@
     Date: 10/20/2018
     Availability: https://github.com/Vysh01/android-maps-directions/blob/master/app/src/main/java/com/thecodecity/mapsdirection/directionhelpers/PointsParser.java
 
-
     Title: How to Read QR Code Android Using Zxing Library
     Author: Yuqian Cao, Space-O Technologies
     Date: 2020/03/10
@@ -69,7 +68,6 @@
     Date: 2020/03/02
     Code version: N/A
     Availability: https://stackoverflow.com/questions/140131/convert-a-string-representation-of-a-hex-dump-to-a-byte-array-using-java
-
 
     Title: Clear the app data programmatically in android
     Author: Yuqian Cao, Vignaraj from Madurai, TN India
