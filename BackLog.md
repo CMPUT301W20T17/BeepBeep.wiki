@@ -8,11 +8,13 @@ Requests
 | --- | --- | --- | --- | --- | --- |
 | US 01.01.01 | Rider request ride | 5 | HIGH |COMPLETE|P1|
 | US 01.02.01 | Rider view own request | 5 | HIGH |COMPLETE|P1|
-| US 01.03.01 | Rider get notice of request being accepted | 7 | HIGH |||
-| US 01.04.01 | Rider can cancel request | 5 | HIGH |COMPLETE|P1|
-| US 01.05.01 | Rider can contact driver who accepted their request | 5 | MEDIUM |COMPLETE|P2|
-| US 01.06.01 | Rider can get price estimate and can add tip if desired | 3 | MEDIUM ||
-| US 01.07.01 | Rider can confirm the completion of request and pay | 10 | HIGH ||
+| US 01.03.01 | Rider will receive notification of their request being accepted by a driver| 7 | HIGH |||
+| US 01.04.01 | Rider can cancel their request | 5 | HIGH |COMPLETE|P1|
+| US 01.05.01 | Rider can contact driver who accepted their request by either phone or email| 5 | MEDIUM |COMPLETE|P2|
+| US 01.06.01 | Rider can get price estimate | 3 | MEDIUM ||
+| US 01.06.01 | Rider can add tip if desired | 3 | MEDIUM ||
+| US 01.07.01 | Rider can confirm the completion of request | 10 | HIGH ||
+| US 01.07.01 | Rider can pay | 10 | HIGH ||
 | US 01.08.01 | Rider can cancel ride before pickup | 5 | HIGH |COMPLETE|P1|
 | US 01.10.01 | Rider can see info of the driver that accepted their request | 5 | MEDIUM |||
 | US 01.11.01 | Rider can rate driver (binary rating) | 5 | MEDIUM |||
@@ -23,7 +25,7 @@ Status
 
 | User Story ID | Description | Story Point | Risk Level | Status | Assignment |
 | --- | --- | --- | --- | --- | --- |
-| US 02.01.01 | User can see the status of their request | 6 | HIGH |COMPLETE|P1|
+| US 02.01.01 | User can see the status of their request, whether if it was accepted or pending or completed | 6 | HIGH |COMPLETE|P1|
 
 
 
@@ -33,9 +35,10 @@ User Profile
 
 | User Story ID | Description | Story Point | Risk Level | Status | Assignment |
 | --- | --- | --- | --- | --- | --- |
-| US 03.01.01 | User have profile with unique-username and contact info | 5 | HIGH |COMPLETE|P2|
-| US 03.02.01 | User can edit contact info | 5 | LOW |COMPLETE|P2|
-| US 03.03.01 | User can retrieve contact info of anything whom they&#39;ve interacted with before | 6 | LOW |COMPLETE|P2|
+| US 03.01.01 | User have profile with unique-username | 5 | HIGH |COMPLETE|P2|
+| US 03.01.01 | User have profile with contact info | 5 | HIGH |COMPLETE|P2|
+| US 03.02.01 | User can edit their contact info | 5 | MEDIUM |COMPLETE|P2|
+| US 03.03.01 | User can retrieve contact info of anything whom they&#39;ve interacted with before, such as their past driver | 6 | LOW |COMPLETE|P2|
 
 
 
@@ -43,7 +46,7 @@ Searching
 
 | User Story ID | Description | Story Point | Risk Level | Status | Assignment |
 | --- | --- | --- | --- | --- | --- |
-| US 04.01.01 | Driver can see a list of request sorted based on geolocation | 5 | HIGH ||
+| US 04.01.01 | Driver can see a list of request sorted based on geolocation from closest to farthest | 5 | HIGH ||
 
 
 
@@ -51,7 +54,8 @@ Accepting
 
 | User Story ID | Description | Story Point | Risk Level | Status | Assignment |
 | --- | --- | --- | --- | --- | --- |
-| US 05.01.01 | Driver can accept request and accept payment upon completion of the ride | 4 | HIGH ||
+| US 05.01.01 | Driver can accept request| 4 | HIGH ||
+| US 05.01.01 | Driver can accept payment upon completion of the ride | 4 | HIGH ||
 | US 05.02.01 | Driver can view the last request that he accepted | 3 | HIGH ||
 | US 05.03.01 | Driver can see if their offer was accepted by the server | 4 | HIGH ||
 
@@ -79,12 +83,4 @@ Payment
 | --- | --- | --- | --- | --- | --- |
 | US 08.01.01 | Rider can generate QRbuck | 10 | HIGH | COMPLETE | P3 |
 | US 08.02.01 | Driver can scan QRbuck | 10 | HIGH | COMPLETE | P3 |
-
-
-
-TODO:
-better description, more detailed!
-
-create card in github project using the user story number, then assignment team member into each story
----- and the assignment should be roughly equal amongst the members 
 
