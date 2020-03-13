@@ -25,7 +25,8 @@
 
 ## <a name="P3"></a>
 ## Part 3
-InProgress...
+- [Product Backlog](https://github.com/CMPUT301W20T17/BeepBeep/wiki/BackLog)
+
 
 ## <a name="P4"></a>
 ## Part 4
