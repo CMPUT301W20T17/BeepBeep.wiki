@@ -1,4 +1,4 @@
-Points Total: 145
+Points Total: 131
 
 Points Completed: 77
 
