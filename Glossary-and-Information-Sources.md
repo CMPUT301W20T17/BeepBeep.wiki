@@ -1,5 +1,7 @@
 # Glossary and Information Sources
 
+[LICENSE](https://github.com/CMPUT301W20T17/BeepBeep/blob/master/LICENSE.md)
+
 ## Glossary
 
 |Term | Definition |
