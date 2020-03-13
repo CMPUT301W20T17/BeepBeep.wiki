@@ -43,7 +43,7 @@ Searching
 
 | User Story ID | Description | Story Point | Risk Level | Status | Assignment |
 | --- | --- | --- | --- | --- | --- |
-| US 04.01.01 | Driver can see a list of request sorted based on geolocation | 8 | HIGH ||
+| US 04.01.01 | Driver can see a list of request sorted based on geolocation | 5 | HIGH ||
 
 
 
@@ -51,15 +51,15 @@ Accepting
 
 | User Story ID | Description | Story Point | Risk Level | Status | Assignment |
 | --- | --- | --- | --- | --- | --- |
-| US 05.01.01 | Driver can accept request and accept payment upon completion of the ride | 6 | HIGH ||
-| US 05.02.01 | Driver can view the last request that he accepted | 4 | HIGH ||
-| US 05.03.01 | Driver can see if their offer was accepted by the server | 6 | HIGH ||
+| US 05.01.01 | Driver can accept request and accept payment upon completion of the ride | 4 | HIGH ||
+| US 05.02.01 | Driver can view the last request that he accepted | 3 | HIGH ||
+| US 05.03.01 | Driver can see if their offer was accepted by the server | 4 | HIGH ||
 
 Offline behavior
 
 | User Story ID | Description | Story Point | Risk Level | Status | Assignment |
 | --- | --- | --- | --- | --- | --- |
-| US 06.01.01 | Driver can see ride history offline | 3 | LOW |||
+| US 06.01.01 | Driver can see ride history offline | 1 | LOW |||
 | US 06.02.01 | Rider can see current request offline | 3 | LOW |||
 
 
@@ -69,7 +69,7 @@ Location
 | User Story ID | Description | Story Point | Risk Level | Status | Assignment |
 | --- | --- | --- | --- | --- | --- |
 | US 07.01.01 | Rider can specify request start point and destination on interactive map | 10 | HIGH |COMPLETE|P1|
-| US 07.02.01 | Driver can view request start point and destination on interactive map | 8 | HIGH ||
+| US 07.02.01 | Driver can view request start point and destination on interactive map | 4 | HIGH ||
 
 
 
