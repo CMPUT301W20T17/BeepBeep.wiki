@@ -20,6 +20,12 @@ N/A
 
 ## <a name="P3"></a>
 ## [Part 3]()
+![Imgur](https://i.imgur.com/n9LQ6wu.png)
+![Imgur](https://i.imgur.com/S36Siax.png)
+![Imgur](https://i.imgur.com/xmJKm2F.png)
+![Imgur](https://i.imgur.com/a8ktZmQ.png)
+![Imgur](https://i.imgur.com/uZnQy0Q.png)
+![Imgur](https://i.imgur.com/LiC8myf.png)
 
 ## <a name="P4"></a>
 ## [Part 4]()
