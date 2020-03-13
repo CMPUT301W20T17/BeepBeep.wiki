@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301W20T17/BeepBeep/raw/master/doc/UML1.svg)
+![](https://github.com/CMPUT301W20T17/BeepBeep/raw/master/doc/BeepBeep part3.svg)
