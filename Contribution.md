@@ -34,10 +34,15 @@ N/A
 ## <a name="P4"></a>
 ## Part 4
 |Junqi Zou|zou5|
+
 |Yuqian Cao|yuqian5|
+
 |Lyuyang Wang|lyuyang|
+
 |Junyao Cui|junyao1|
-| Jonathan MartinS|jcmartin
+
+| Jonathan MartinS|jcmartin|
+
 |Xiyuan Shen|xiyuan1|
 
 
