@@ -33,6 +33,11 @@ N/A
 |Xiyuan Shen|xiyuan1|I was pair progarming with Cui in this Project. Our team set the RiderMapsActivity and the request_fragment mainly. We worked on the logic of MapsActivity and Mainactivity,the firestore setting format, and connection with user profile etc. For me, I mainly worked on the request_fragmentand. The fragment will show up after the user enter the pickup point, destination and click on CONFIRM butotn. I set the confirm button and cancel button in the fragment, so that once the user entered the wrong information, they got chance to re-input the address. Also, I set the layout after the user press the confim button, which will show the informaiton including the pickup point, destinaiton, and price(though price cannot calculate now) for now. In this layout, the user can cancel the request before the drive accept the request. After they cancel it, the layout will back to the input layout.|I was mainly working with Cui in this part, he is a awesome partner to work with. All my teammates are good. Everyone did great work. We all participated in, and communicate with each other once there are problemes.|
 ## <a name="P4"></a>
 ## Part 4
-InProgress...
+|Junqi Zou|zou5|
+|Yuqian Cao|yuqian5|
+|Lyuyang Wang|lyuyang|
+|Junyao Cui|junyao1|
+| Jonathan MartinS|jcmartin
+|Xiyuan Shen|xiyuan1|
 
 
