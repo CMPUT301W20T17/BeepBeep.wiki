@@ -16,8 +16,8 @@ Requests
 | US 01.07.01 | Rider can confirm the completion of request | 10 | HIGH |PROGRESS|P2|
 | US 01.07.01 | Rider can pay | 10 | HIGH |COMPLETE|P3|
 | US 01.08.01 | Rider can cancel ride before pickup | 5 | HIGH |COMPLETE|P1|
-| US 01.10.01 | Rider can see info of the driver that accepted their request | 5 | MEDIUM |||
-| US 01.11.01 | Rider can rate driver (binary rating) | 5 | MEDIUM |||
+| US 01.10.01 | Rider can see info of the driver that accepted their request | 5 | MEDIUM |COMPLETE|P2|
+| US 01.11.01 | Rider can rate driver (binary rating) | 5 | MEDIUM |COMPLETE|P2|
 
 
 
