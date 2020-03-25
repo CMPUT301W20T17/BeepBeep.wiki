@@ -13,7 +13,7 @@ Requests
 | US 01.05.01 | Rider can contact driver who accepted their request by either phone or email| 5 | MEDIUM |COMPLETE|P2|
 | US 01.06.01 | Rider can get price estimate | 3 | MEDIUM |COMPLETE|P1|
 | US 01.06.01 | Rider can add tip if desired | 3 | MEDIUM |PROGRESS|P1|
-| US 01.07.01 | Rider can confirm the completion of request | 10 | HIGH ||
+| US 01.07.01 | Rider can confirm the completion of request | 10 | HIGH |PROGRESS|P2|
 | US 01.07.01 | Rider can pay | 10 | HIGH ||
 | US 01.08.01 | Rider can cancel ride before pickup | 5 | HIGH |COMPLETE|P1|
 | US 01.10.01 | Rider can see info of the driver that accepted their request | 5 | MEDIUM |||
