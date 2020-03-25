@@ -11,7 +11,7 @@ Requests
 | US 01.03.01 | Rider will receive notification of their request being accepted by a driver| 7 | HIGH |||
 | US 01.04.01 | Rider can cancel their request | 5 | HIGH |COMPLETE|P1|
 | US 01.05.01 | Rider can contact driver who accepted their request by either phone or email| 5 | MEDIUM |COMPLETE|P2|
-| US 01.06.01 | Rider can get price estimate | 3 | MEDIUM ||
+| US 01.06.01 | Rider can get price estimate | 3 | MEDIUM |COMPLETE|P1|
 | US 01.06.01 | Rider can add tip if desired | 3 | MEDIUM ||
 | US 01.07.01 | Rider can confirm the completion of request | 10 | HIGH ||
 | US 01.07.01 | Rider can pay | 10 | HIGH ||
