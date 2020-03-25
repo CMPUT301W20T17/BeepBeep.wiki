@@ -46,7 +46,7 @@ Searching
 
 | User Story ID | Description | Story Point | Risk Level | Status | Assignment |
 | --- | --- | --- | --- | --- | --- |
-| US 04.01.01 | Driver can see a list of request sorted based on geolocation from closest to farthest | 5 | HIGH ||
+| US 04.01.01 | Driver can see a list of request sorted based on geolocation from closest to farthest | 5 | HIGH |PROGRESS|P1|
 
 
 
