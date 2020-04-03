@@ -36,7 +36,7 @@ N/A
 |NAME|CCID|CONTRIBUTION|PEER REVIEW|
 |:---:|:---:|:---|:---|
 |Junqi Zou|zou5|PLACEHOLDER|PLACEHOLDER|
-|Yuqian Cao|yuqian5|PLACEHOLDER|PLACEHOLDER|
+|Yuqian Cao|yuqian5|I created orderRecordManager to allow the app to function offline and InputValidation to check all user input. Fixed bugs in multiple class. Also wrote test for Order, Login, OrderRecordManager and InputValidation.|I believe everyone did a excellent job is completing this project. We had daily scrum meeting to ensure progress and we always have a full attendance. I'm honored to have the opportunity to work with this team.|
 |Lyuyang Wang|lyuyang|PLACEHOLDER|PLACEHOLDER|
 |Junyao Cui|junyao1|PLACEHOLDER|PLACEHOLDER|
 | Jonathan MartinS|jcmartin|PLACEHOLDER|PLACEHOLDER|
