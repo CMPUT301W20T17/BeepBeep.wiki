@@ -29,6 +29,7 @@ N/A
 
 ## <a name="P4"></a>
 ## [Part 4]()
-
-
-TODO: add sequence for offline function 
+![Imgur](https://i.imgur.com/tI8HD3j.png)
+![Imgur](https://i.imgur.com/N29hm6Y.png)
+![Imgur](https://i.imgur.com/kKfT4dz.png)
+![Imgur](https://i.imgur.com/XdVPyoe.png)
