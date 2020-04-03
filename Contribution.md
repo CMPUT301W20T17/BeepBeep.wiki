@@ -40,6 +40,6 @@ N/A
 |Lyuyang Wang|lyuyang|PLACEHOLDER|PLACEHOLDER|
 |Junyao Cui|junyao1|PLACEHOLDER|PLACEHOLDER|
 | Jonathan MartinS|jcmartin|PLACEHOLDER|PLACEHOLDER|
-|Xiyuan Shen|xiyuan1|PLACEHOLDER|PLACEHOLDER|
+|Xiyuan Shen|xiyuan1|I was pair programming with Cui in this Project. Our team set the RiderMapsActivity, the DriverMapActivity and the request_fragment mainly. We worked on the DriverMapActivity mainly in this part, and clarified the logic on how make the DriverMapActivity better connect to the RiderMapActivity and also afterparts. We connect the DriverMapActivity with the RiderMapActivity mostly..Once the rider side clicked the confirm button, the driver side was able to search the rider in a radius of 5 KMs. Then, there will be a list for driver to choose and rider will also receive the notification after driver choose this request. Rider are able to cancel the request before the driver pick up. Driver will have notification if the rider cancel the request. If driver has pick up the rider, then after driver press the “To Start” button, there will be no cancel request button,and only one completed button which will pop out a notification no matter which side click on it.|I was mainly working with Cui in this part, he is an awesome partner to work with. All my teammates are good. Everyone did great work. We all participated in, and communicated with each other once there were problems. Good job everyone, I’m glad to work with you.|
 
 
