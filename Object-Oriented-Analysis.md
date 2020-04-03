@@ -8,4 +8,4 @@ N/A
 ![](https://github.com/CMPUT301W20T17/BeepBeep/raw/master/doc/UML2.svg)
 
 ## Part 4
-InProgress...
+![](https://github.com/CMPUT301W20T17/BeepBeep/raw/master/doc/UML3.svg)
