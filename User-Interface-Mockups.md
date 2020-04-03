@@ -23,3 +23,8 @@ N/A
 
 ## <a name="P4"></a>
 ## Part 4
+![](https://i.imgur.com/0liasQ9.png)
+![](https://i.imgur.com/FiT6iAR.png)
+![](https://i.imgur.com/hoHRQUH.png)
+![](https://i.imgur.com/JNsCvFe.png)
+![](https://i.imgur.com/Trx6RVn.png)
