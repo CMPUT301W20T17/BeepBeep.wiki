@@ -35,7 +35,7 @@ N/A
 ## Part 4
 |NAME|CCID|CONTRIBUTION|PEER REVIEW|
 |:---:|:---:|:---|:---|
-|Junqi Zou|zou5|PLACEHOLDER|PLACEHOLDER|
+|Junqi Zou|zou5|Doing the rating activity, the rider can rate the driver by sums up and sums down, collaborate with group1 for current activity, add the search current activity fragment, add the current activity on the rider map when there is a current activity, add the offline behaviour for current activity, change the order history’s view, instead of having view button, change to the image for profile. Connect the complete button to the payment activity. Update the respond mockup and story board for the whole app.Collaborate and split up the work above with Lyuyang. Help debugging with other groups.|The collaboration went good, we have done a lot of great work together and I'm glad that I'm in this group.|
 |Yuqian Cao|yuqian5|I created orderRecordManager to allow the app to function offline and InputValidation to check all user input. Fixed bugs in multiple class. Also wrote test for Order, Login, OrderRecordManager and InputValidation.|I believe everyone did a excellent job is completing this project. We had daily scrum meeting to ensure progress and we always have a full attendance. I'm honored to have the opportunity to work with this team.|
 |Lyuyang Wang|lyuyang|PLACEHOLDER|PLACEHOLDER|
 |Junyao Cui|junyao1|PLACEHOLDER|PLACEHOLDER|
