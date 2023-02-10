@@ -43,3 +43,4 @@
 ## Contribution 
 
 [GOTO](https://github.com/CMPUT301W20T17/BeepBeep/wiki/Contribution)
+[UML1](https://github.com/CMPUT301W20T17/BeepBeep/blob/master/doc/UML1.svg)
